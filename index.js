@@ -26,6 +26,7 @@ db.serialize(() => {
 
 // Middleware
 app.use(express.json());
+app.use(express.static('public')); // This line serves your index.html dashboard from the public folder
 
 // API Route to fetch recent logs
 app.get('/api/logs', (req, res) => {
